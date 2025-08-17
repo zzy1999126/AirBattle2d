@@ -11,10 +11,10 @@ import io.github.mofashi.airbattle2d.world.vehicles.Burner;
 /**
  * 接受外部数据格式创建世界对象的工厂. 暂时还未实现，用测试方法临时创建一些对象凑合
  */
-public class Factory {
+public class WorldFactory {
     public World box2dWorld;
 
-    public Factory(World box2dWorld) {
+    public WorldFactory(World box2dWorld) {
         this.box2dWorld = box2dWorld;
     }
 
